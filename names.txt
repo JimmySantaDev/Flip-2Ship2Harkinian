@@ -1,0 +1,3 @@
+# How this port shows on the Flip's Ports list.
+# upstream launcher | name on the Flip | box art taken from the port
+Ship of Harkinian 2.sh | Zelda - Majora's Mask | soh2/cover.png
